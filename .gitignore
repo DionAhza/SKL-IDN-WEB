@@ -1,0 +1,37 @@
+# Laravel core
+/vendor
+/node_modules
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Laravel storage
+/storage/*.key
+/storage/logs
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Cache & bootstrap
+/bootstrap/cache/*
+
+# IDE / Editor
+/.idea
+/.vscode
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHPUnit
+.phpunit.result.cache
+
+# npm / yarn logs
+npm-debug.log
+yarn-error.log
+
+# Misc
+/public/hot
+/public/storage
